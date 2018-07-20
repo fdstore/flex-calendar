@@ -30,3 +30,4 @@ node_modules
 .AppleDouble
 
 bower_components/
+config.bat
